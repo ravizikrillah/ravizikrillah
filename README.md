@@ -11,6 +11,9 @@
   <a href="https://www.skills.sh/ravizikrillah">
     <img src="https://img.shields.io/badge/skills.sh-ravizikrillah-0284c7?style=flat&logo=github&logoColor=white" alt="Skills Directory" />
   </a>
+  <a href="https://paypal.me/ravizikrillah" target="_blank">
+    <img src="https://img.shields.io/badge/Sponsor-PayPal-00457C?style=flat&logo=paypal&logoColor=white" alt="Sponsor via PayPal" />
+  </a>
 </p>
 
 <h3 align="center">🛠️ Languages, Architecture &amp; Tools</h3>
@@ -80,6 +83,15 @@
           <a href="https://github.com/ravizikrillah/CleanFrame-AndroidTV"><b>CleanFrame-AndroidTV</b></a> — Distraction-free Google TV / Android TV home launcher with Art Mode screensaver.
         </li>
       </ul>
+      <h3>💖 Sponsor &amp; Support</h3>
+      <p>
+        If you find my open-source projects, AI agent skills, or tools helpful, feel free to sponsor or support my work via PayPal:
+      </p>
+      <p>
+        <a href="https://paypal.me/ravizikrillah" target="_blank">
+          <img src="https://img.shields.io/badge/Support_via_PayPal-paypal.me%2Fravizikrillah-00457C?style=for-the-badge&logo=paypal&logoColor=white" alt="Support via PayPal" />
+        </a>
+      </p>
     </td>
     <td width="52%" valign="top">
       <h3>🌐 Let's Connect and Grow Together!</h3>
